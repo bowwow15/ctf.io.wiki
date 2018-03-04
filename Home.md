@@ -1,0 +1,3 @@
+Welcome to the ctf.io wiki!
+
+We are in the process of developing a game, inspired by surviv.io...
